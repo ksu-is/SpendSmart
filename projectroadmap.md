@@ -1,0 +1,73 @@
+# SpendSmart: Student Budget & Expense Tracker
+## Project Roadmap
+
+**Developer:** Adriana Reyes  
+**Course:** IS 3020 – Application Development  
+**Project Type:** Individual Python Project
+
+### 1. Project Overview
+SpendSmart is a Python-based budget and expense tracker designed to help college students manage their finances. The program will allow users to enter their monthly income, record expenses by category, monitor their remaining budget, and track progress toward a savings goal.
+
+### 2. Sprint 1: Research and Evaluation
+During Sprint 1, I created my SpendSmart GitHub repository, updated the README.md file, and reviewed an existing Python expense tracker to understand how similar programs work.
+
+**Python Project Reviewed:**  
+https://github.com/Pratyushsharma28/Student-Expense-Tracker
+
+The existing program uses Python fundamentals such as variables, lists, loops, conditional statements, and user input to track expenses and calculate a remaining monthly budget.
+
+### 3. Python Program Testing
+I downloaded the existing project from GitHub, opened it in Visual Studio Code, and ran the `EXPENSE1.PY` file using Python 3.
+
+I completed the following tests:
+
+- Entered a monthly budget of 1,000.
+- Added an expense of 150 under the Food category.
+- Used the Budget Summary feature to verify that the remaining balance was correctly calculated as 850.
+- Used the View Expenses feature to check the recorded expense.
+- Exited the program using the main menu.
+
+The program ran successfully, and the tested features worked as expected.
+
+### 4. Evaluation of the Existing Program
+The existing Python project provides a useful starting point because it demonstrates how to build a menu-driven expense tracker.
+
+**Strengths:**
+- Simple and easy-to-understand menu
+- Allows users to add and view expenses
+- Calculates total expenses and remaining budget
+- Warns users when their budget is exceeded
+
+**Limitations:**
+- Does not separately track monthly income
+- Does not include a savings goal feature
+- Does not save expenses for future sessions
+- Uses rupees instead of U.S. dollars
+- Does not provide a category-based spending summary
+
+### 5. Planned SpendSmart Features
+- Enter and track monthly income
+- Record expenses by category
+- Calculate total spending and remaining budget
+- Display spending summaries by category
+- Set and monitor a savings goal
+- Save financial records to a file for future use
+
+### 6. Future Sprint Goals
+- **Sprint 2:** Develop the basic SpendSmart menu, income tracking, and expense entry features.
+- **Sprint 3:** Add budget calculations, category summaries, and savings goal tracking.
+- **Sprint 4:** Implement file saving and loading, test the program, fix errors, and finalize the project.
+
+### 7. Current Progress
+- [x] Submit initial project proposal
+- [x] Register SpendSmart in the class project spreadsheet
+- [x] Join the KSU-IS GitHub organization
+- [x] Create the SpendSmart GitHub repository
+- [x] Update and commit README.md
+- [x] Review an existing Python expense tracker
+- [x] Run and test the existing Python code
+- [ ] Develop the SpendSmart application
+- [ ] Complete testing and final project documentation
+
+### 8. Next Steps
+My next step is to begin writing the SpendSmart Python program using the concepts I reviewed during Sprint 1. I will focus first on building a functional menu and implementing the basic income and expense tracking features before adding more advanced functionality.
