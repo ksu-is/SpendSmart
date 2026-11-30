@@ -80,7 +80,7 @@ My next step is to begin writing the SpendSmart Python program using the concept
 - [x] Display recorded expenses
 - [x] Improve input validation and error handling
 - [x] Perform manual testing of implemented features
-- [ ] Verify that all Sprint 2 commits are pushed to GitHub
+- [x] Verify that all Sprint 2 commits are pushed to GitHub
 
 During Sprint 2, I will develop SpendSmart incrementally, test each new feature, and use GitHub Desktop to commit and push meaningful code changes. I will update this checklist as tasks are completed and add new tasks as needed.
 
