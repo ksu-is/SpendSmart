@@ -25,6 +25,30 @@ def enter_income():
         except ValueError:
             print("Please enter a valid dollar amount.")
 
+def select_category():
+    categories = [
+        "Food",
+        "Transportation",
+        "Entertainment",
+        "Shopping",
+        "School Supplies",
+        "Other"
+    ]
+
+    while True:
+        print("\n--- Expense Categories ---")
+
+        for number, category in enumerate(categories, start=1):
+            print(f"{number}. {category}")
+
+        choice = input("Select a category (1-6): ")
+
+        if choice in ["1", "2", "3", "4", "5", "6"]:
+            return categories[int(choice) - 1]
+
+        else:
+            print("Invalid category. Please try again.")
+
 def main():
     print("Welcome to SpendSmart!")
     print("Take control of your student finances.")
@@ -38,7 +62,8 @@ def main():
             monthly_income = enter_income()
 
         elif choice == "2":
-            print("Expense entry coming soon.")
+            category = select_category()
+            print(f"Selected category: {category}")
 
         elif choice == "3":
             print("Expense history coming soon.")
