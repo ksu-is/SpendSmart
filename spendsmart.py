@@ -74,6 +74,20 @@ def add_expense(expenses):
     expenses.append(expense)
 
     print(f"Expense added successfully: ${amount:.2f}")
+def view_expenses(expenses):
+    print("\n========== EXPENSE HISTORY ==========")
+
+    if not expenses:
+        print("No expenses have been recorded yet.")
+        return
+
+    for number, expense in enumerate(expenses, start=1):
+        print(f"\nExpense #{number}")
+        print(f"Category: {expense['category']}")
+        print(f"Description: {expense['description']}")
+        print(f"Amount: ${expense['amount']:.2f}")
+
+    print("\n=====================================")
 
 def main():
     print("Welcome to SpendSmart!")
@@ -92,7 +106,7 @@ def main():
             add_expense(expenses)
 
         elif choice == "3":
-            print("Expense history coming soon.")
+            view_expenses(expenses)
 
         elif choice == "4":
             print("Thank you for using SpendSmart!")
