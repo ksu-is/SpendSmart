@@ -76,7 +76,7 @@ My next step is to begin writing the SpendSmart Python program using the concept
 - [x] Create the SpendSmart Python application and interactive main menu
 - [x] Implement monthly income tracking
 - [x] Create expense categories and category selection
-- [ ] Implement expense entry and recording
+- [x] Implement expense entry and recording
 - [ ] Display recorded expenses
 - [ ] Improve input validation and error handling
 - [ ] Perform manual testing of implemented features
@@ -92,3 +92,5 @@ During Sprint 2, I will develop SpendSmart incrementally, test each new feature,
 - Tested invalid inputs, negative income, valid income, and updating monthly income. All planned tests passed successfully.
 - Created six expense categories, including Food, Transportation, Entertainment, Shopping, School Supplies, and Other.
 - Implemented a numbered category selection menu and tested all six categories and invalid selections. All planned tests passed successfully.
+- Implemented expense entry using dictionaries and a list to store expense categories, descriptions, and dollar amounts.
+- Tested multiple expense entries, decimal amounts, negative amounts, zero, and non-numeric inputs. All planned tests passed successfully.

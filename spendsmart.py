@@ -49,10 +49,37 @@ def select_category():
         else:
             print("Invalid category. Please try again.")
 
+def add_expense(expenses):
+    category = select_category()
+    description = input("Enter expense description: ")
+
+    while True:
+        try:
+            amount = float(input("Enter expense amount: $"))
+
+            if amount <= 0:
+                print("Expense amount must be greater than zero.")
+            else:
+                break
+
+        except ValueError:
+            print("Please enter a valid dollar amount.")
+
+    expense = {
+        "category": category,
+        "description": description,
+        "amount": amount
+    }
+
+    expenses.append(expense)
+
+    print(f"Expense added successfully: ${amount:.2f}")
+
 def main():
     print("Welcome to SpendSmart!")
     print("Take control of your student finances.")
     monthly_income = 0.0
+    expenses = []
 
     while True:
         display_menu()
@@ -62,8 +89,7 @@ def main():
             monthly_income = enter_income()
 
         elif choice == "2":
-            category = select_category()
-            print(f"Selected category: {category}")
+            add_expense(expenses)
 
         elif choice == "3":
             print("Expense history coming soon.")
