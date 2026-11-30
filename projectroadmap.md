@@ -78,8 +78,8 @@ My next step is to begin writing the SpendSmart Python program using the concept
 - [x] Create expense categories and category selection
 - [x] Implement expense entry and recording
 - [x] Display recorded expenses
-- [ ] Improve input validation and error handling
-- [ ] Perform manual testing of implemented features
+- [x] Improve input validation and error handling
+- [x] Perform manual testing of implemented features
 - [ ] Verify that all Sprint 2 commits are pushed to GitHub
 
 During Sprint 2, I will develop SpendSmart incrementally, test each new feature, and use GitHub Desktop to commit and push meaningful code changes. I will update this checklist as tasks are completed and add new tasks as needed.
@@ -100,3 +100,14 @@ During Sprint 2, I will develop SpendSmart incrementally, test each new feature,
 
 **Emerging Tasks:**
 - [ ] Implement the ability to delete incorrectly entered expenses in a future sprint. This need was identified during manual testing when an unintended expense was recorded.
+- Improved input validation by preventing empty expense descriptions, rejecting non-finite financial amounts, and removing unnecessary spaces from user inputs.
+- Performed final manual and regression testing to verify that income tracking, expense entry, category selection, and expense history continue to work correctly.
+- Confirmed that expenses are retained during an active session but reset when the application is restarted. Permanent file storage will be implemented during Sprint 4.
+
+### 10. Sprint 2 Development Summary
+
+During Sprint 2, I developed the basic functionality of SpendSmart, including an interactive main menu, monthly income tracking, expense categories, expense entry, expense history, and input validation.
+
+I developed and tested each feature incrementally using Visual Studio Code and GitHub Desktop. I also identified the need for an expense deletion feature during manual testing and added it to my emerging tasks.
+
+During Sprint 3, I plan to implement budget calculations, category-based spending summaries, and savings goal tracking.

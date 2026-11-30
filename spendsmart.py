@@ -1,6 +1,10 @@
+
 # SpendSmart: Student Budget & Expense Tracker
 # Developer: Adriana Reyes
 # Course: IS 3020 - Application Development
+
+import math
+
 
 def display_menu():
     print("\n========== SPENDSMART ==========")
@@ -11,12 +15,15 @@ def display_menu():
     print("4. Exit")
     print("================================")
 
+
 def enter_income():
     while True:
         try:
             income = float(input("Enter your monthly income: $"))
 
-            if income < 0:
+            if not math.isfinite(income):
+                print("Please enter a finite dollar amount.")
+            elif income < 0:
                 print("Income cannot be negative.")
             else:
                 print(f"Monthly income saved: ${income:.2f}")
@@ -24,6 +31,7 @@ def enter_income():
 
         except ValueError:
             print("Please enter a valid dollar amount.")
+
 
 def select_category():
     categories = [
@@ -41,7 +49,7 @@ def select_category():
         for number, category in enumerate(categories, start=1):
             print(f"{number}. {category}")
 
-        choice = input("Select a category (1-6): ")
+        choice = input("Select a category (1-6): ").strip()
 
         if choice in ["1", "2", "3", "4", "5", "6"]:
             return categories[int(choice) - 1]
@@ -49,15 +57,25 @@ def select_category():
         else:
             print("Invalid category. Please try again.")
 
+
 def add_expense(expenses):
     category = select_category()
-    description = input("Enter expense description: ")
+
+    while True:
+        description = input("Enter expense description: ").strip()
+
+        if description:
+            break
+
+        print("Expense description cannot be empty.")
 
     while True:
         try:
             amount = float(input("Enter expense amount: $"))
 
-            if amount <= 0:
+            if not math.isfinite(amount):
+                print("Please enter a finite dollar amount.")
+            elif amount <= 0:
                 print("Expense amount must be greater than zero.")
             else:
                 break
@@ -74,6 +92,8 @@ def add_expense(expenses):
     expenses.append(expense)
 
     print(f"Expense added successfully: ${amount:.2f}")
+
+
 def view_expenses(expenses):
     print("\n========== EXPENSE HISTORY ==========")
 
@@ -89,6 +109,7 @@ def view_expenses(expenses):
 
     print("\n=====================================")
 
+
 def main():
     print("Welcome to SpendSmart!")
     print("Take control of your student finances.")
@@ -97,7 +118,7 @@ def main():
 
     while True:
         display_menu()
-        choice = input("Select an option (1-4): ")
+        choice = input("Select an option (1-4): ").strip()
 
         if choice == "1":
             monthly_income = enter_income()
