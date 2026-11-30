@@ -74,7 +74,7 @@ My next step is to begin writing the SpendSmart Python program using the concept
 
 ### 9. Sprint 2: Development and Progress Tracking
 - [x] Create the SpendSmart Python application and interactive main menu
-- [ ] Implement monthly income tracking
+- [x] Implement monthly income tracking
 - [ ] Create expense categories and category selection
 - [ ] Implement expense entry and recording
 - [ ] Display recorded expenses
@@ -83,7 +83,10 @@ My next step is to begin writing the SpendSmart Python program using the concept
 - [ ] Verify that all Sprint 2 commits are pushed to GitHub
 
 During Sprint 2, I will develop SpendSmart incrementally, test each new feature, and use GitHub Desktop to commit and push meaningful code changes. I will update this checklist as tasks are completed and add new tasks as needed.
+
 **Development and Testing Log:**
 
 - Created spendsmart.py with an interactive main menu, menu navigation, and an exit option.
 - Tested all four menu options and an invalid selection. All tests passed, and the program exited successfully.
+- Implemented monthly income tracking with dollar formatting and validation for negative amounts and non-numeric inputs.
+- Tested invalid inputs, negative income, valid income, and updating monthly income. All planned tests passed successfully.

@@ -11,17 +11,31 @@ def display_menu():
     print("4. Exit")
     print("================================")
 
+def enter_income():
+    while True:
+        try:
+            income = float(input("Enter your monthly income: $"))
+
+            if income < 0:
+                print("Income cannot be negative.")
+            else:
+                print(f"Monthly income saved: ${income:.2f}")
+                return income
+
+        except ValueError:
+            print("Please enter a valid dollar amount.")
 
 def main():
     print("Welcome to SpendSmart!")
     print("Take control of your student finances.")
+    monthly_income = 0.0
 
     while True:
         display_menu()
         choice = input("Select an option (1-4): ")
 
         if choice == "1":
-            print("Income tracking coming soon.")
+            monthly_income = enter_income()
 
         elif choice == "2":
             print("Expense entry coming soon.")
