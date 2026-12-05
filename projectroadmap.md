@@ -122,7 +122,7 @@ During Sprint 3, I will expand SpendSmart's functionality by implementing budget
 
 - [x] Implement total expense and remaining budget calculations.
 - [x] Add budget warnings and financial status messages.
-- [] Implement category-based spending summaries.
+- [x] Implement category-based spending summaries.
 - [ ] Implement savings goal tracking.
 - [ ] Add the ability to delete incorrectly entered expenses.
 - [ ] Refine application functionality and input validation.
@@ -137,6 +137,9 @@ During Sprint 3, I will expand SpendSmart's functionality by implementing budget
 - Implemented spending percentage calculations to show how much of the user's monthly income has been spent.
 - Added financial status messages to notify users when they are within budget, approaching the budget limit, reaching the budget limit, or exceeding their budget.
 - Added a positive income check to prevent division-by-zero errors.
+- Implemented a category-based spending summary using dictionaries and loops to organize and calculate expenses.
+- Added percentage calculations to display the proportion of total spending within each expense category.
+- Updated the main menu to include a View Category Summary option.
 
 **Testing and Validation:**
 - Successfully tested the budget summary with no recorded income or expenses, a single expense, and multiple expenses.
@@ -145,5 +148,9 @@ During Sprint 3, I will expand SpendSmart's functionality by implementing budget
 - Successfully tested budget status messages at 20%, 80%, 100%, and 105% of monthly income spent.
 - Verified that the application handles zero monthly income without calculation errors.
 - Performed regression testing to confirm that updating monthly income recalculates the spending percentage and remaining budget without removing previously recorded expenses.
+- Successfully tested category summaries with no expenses, a single expense, multiple expenses within the same category, and expenses across different categories.
+- Verified that category totals and spending percentages are calculated correctly.
+- Resolved an indentation error and successfully reran the application.
+- Performed regression testing to confirm that expense history, budget calculations, and financial status messages continue to work correctly.
 
 **Emerging Tasks:**

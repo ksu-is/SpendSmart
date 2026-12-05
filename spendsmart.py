@@ -13,7 +13,8 @@ def display_menu():
     print("2. Add Expense")
     print("3. View Expenses")
     print("4. View Budget Summary")
-    print("5. Exit")
+    print("5. View Category Summary")
+    print("6. Exit")
     print("================================")
 
 
@@ -137,6 +138,35 @@ def view_budget_summary(monthly_income, expenses):
 
     print("====================================")
 
+def view_category_summary(expenses):
+    print("\n========== CATEGORY SUMMARY ==========")
+
+    if not expenses:
+        print("No expenses have been recorded yet.")
+        return
+
+    category_totals = {
+        "Food": 0.0,
+        "Transportation": 0.0,
+        "Entertainment": 0.0,
+        "Shopping": 0.0,
+        "School Supplies": 0.0,
+        "Other": 0.0
+    }
+
+    for expense in expenses:
+        category = expense["category"]
+        category_totals[category] += expense["amount"]
+
+    total_expenses = sum(category_totals.values())
+
+    for category, amount in category_totals.items():
+        percentage = (amount / total_expenses) * 100
+        print(f"{category}: ${amount:.2f} ({percentage:.2f}%)")
+
+    print(f"\nTotal Expenses: ${total_expenses:.2f}")
+    print("======================================")
+
 def main():
     print("Welcome to SpendSmart!")
     print("Take control of your student finances.")
@@ -145,7 +175,7 @@ def main():
 
     while True:
         display_menu()
-        choice = input("Select an option (1-5): ").strip()
+        choice = input("Select an option (1-6): ").strip()
 
         if choice == "1":
             monthly_income = enter_income()
@@ -160,6 +190,9 @@ def main():
             view_budget_summary(monthly_income, expenses)
 
         elif choice == "5":
+            view_category_summary(expenses)
+
+        elif choice == "6":
             print("Thank you for using SpendSmart!")
             break
 
