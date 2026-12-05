@@ -127,7 +127,7 @@ During Sprint 3, I will expand SpendSmart's functionality by implementing budget
 - [x] Add the ability to delete incorrectly entered expenses.
 - [x] Refine application functionality and input validation.
 - [x] Perform manual and regression testing.
-- [ ] Create a PowerPoint splash screen introducing SpendSmart.
+- [x] Create a PowerPoint splash screen introducing SpendSmart.
 - [ ] Upload the PowerPoint to GitHub and submit it in D2L.
 
 **Completed Tasks:**
@@ -153,6 +153,9 @@ During Sprint 3, I will expand SpendSmart's functionality by implementing budget
 - Updated the main function to preserve existing financial information when users cancel an input.
 - Resolved the emerging task identified during Sprint 3 manual testing.
 - Completed all planned Sprint 3 coding objectives.
+- Created a professional, single-slide PowerPoint splash screen introducing SpendSmart to technical and nontechnical stakeholders.
+- Included the project title, tagline, developer name, key features, and two actual application screenshots.
+- Verified that all six Sprint 3 code commits appear in the GitHub repository.
 
 **Testing and Validation:**
 - Successfully tested the budget summary with no recorded income or expenses, a single expense, and multiple expenses.
