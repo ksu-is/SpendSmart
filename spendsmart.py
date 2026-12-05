@@ -23,8 +23,14 @@ def display_menu():
 
 def enter_income():
     while True:
+        user_input = input("Enter your monthly income (or type cancel): $").strip()
+
+        if user_input.lower() == "cancel":
+            print("Income entry cancelled.")
+            return None
+
         try:
-            income = float(input("Enter your monthly income: $"))
+            income = float(user_input)
 
             if not math.isfinite(income):
                 print("Please enter a finite dollar amount.")
@@ -54,6 +60,25 @@ def select_category():
         for number, category in enumerate(categories, start=1):
             print(f"{number}. {category}")
 
+        print("0. Cancel")
+
+        choice = input("Select a category (0-6): ").strip()
+
+        if choice == "0" or choice.lower() == "cancel":
+            return None
+
+        elif choice in ["1", "2", "3", "4", "5", "6"]:
+            return categories[int(choice) - 1]
+
+        else:
+            print("Invalid category. Please try again.")
+
+    while True:
+        print("\n--- Expense Categories ---")
+
+        for number, category in enumerate(categories, start=1):
+            print(f"{number}. {category}")
+
         choice = input("Select a category (1-6): ").strip()
 
         if choice in ["1", "2", "3", "4", "5", "6"]:
@@ -66,8 +91,16 @@ def select_category():
 def add_expense(expenses):
     category = select_category()
 
+    if category is None:
+        print("Expense entry cancelled.")
+        return
+
     while True:
-        description = input("Enter expense description: ").strip()
+        description = input("Enter expense description (or type cancel): ").strip()
+
+        if description.lower() == "cancel":
+            print("Expense entry cancelled.")
+            return
 
         if description:
             break
@@ -75,8 +108,14 @@ def add_expense(expenses):
         print("Expense description cannot be empty.")
 
     while True:
+        user_input = input("Enter expense amount (or type cancel): $").strip()
+
+        if user_input.lower() == "cancel":
+            print("Expense entry cancelled.")
+            return
+
         try:
-            amount = float(input("Enter expense amount: $"))
+            amount = float(user_input)
 
             if not math.isfinite(amount):
                 print("Please enter a finite dollar amount.")
@@ -172,8 +211,14 @@ def view_category_summary(expenses):
 
 def set_savings_goal():
     while True:
+        user_input = input("Enter your monthly savings goal (or type cancel): $").strip()
+
+        if user_input.lower() == "cancel":
+            print("Savings goal entry cancelled.")
+            return None
+
         try:
-            goal = float(input("Enter your monthly savings goal: $"))
+            goal = float(user_input)
 
             if not math.isfinite(goal):
                 print("Please enter a finite dollar amount.")
@@ -272,7 +317,10 @@ def main():
         choice = input("Select an option (1-9): ").strip()
 
         if choice == "1":
-            monthly_income = enter_income()
+            new_income = enter_income()
+
+            if new_income is not None:
+                monthly_income = new_income
 
         elif choice == "2":
             add_expense(expenses)
@@ -287,7 +335,10 @@ def main():
             view_category_summary(expenses)
 
         elif choice == "6":
-            savings_goal = set_savings_goal()
+            new_goal = set_savings_goal()
+
+            if new_goal is not None:
+                savings_goal = new_goal
 
         elif choice == "7":
             view_savings_progress(monthly_income, expenses, savings_goal)

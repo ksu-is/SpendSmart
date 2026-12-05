@@ -125,8 +125,8 @@ During Sprint 3, I will expand SpendSmart's functionality by implementing budget
 - [x] Implement category-based spending summaries.
 - [x] Implement savings goal tracking.
 - [x] Add the ability to delete incorrectly entered expenses.
-- [ ] Refine application functionality and input validation.
-- [ ] Perform manual and regression testing.
+- [x] Refine application functionality and input validation.
+- [x] Perform manual and regression testing.
 - [ ] Create a PowerPoint splash screen introducing SpendSmart.
 - [ ] Upload the PowerPoint to GitHub and submit it in D2L.
 
@@ -148,6 +148,11 @@ During Sprint 3, I will expand SpendSmart's functionality by implementing budget
 - Added expense number validation and a confirmation prompt to prevent accidental deletions.
 - Updated the main menu to include a Delete Expense option.
 - Resolved the emerging task identified during Sprint 2 regarding incorrectly entered expenses.
+- Implemented input cancellation functionality for monthly income, expense entry, and savings goal entry.
+- Added cancellation options at multiple stages of expense entry to improve application usability.
+- Updated the main function to preserve existing financial information when users cancel an input.
+- Resolved the emerging task identified during Sprint 3 manual testing.
+- Completed all planned Sprint 3 coding objectives.
 
 **Testing and Validation:**
 - Successfully tested the budget summary with no recorded income or expenses, a single expense, and multiple expenses.
@@ -168,6 +173,19 @@ During Sprint 3, I will expand SpendSmart's functionality by implementing budget
 - Verified that selected expenses are successfully removed and remaining expenses are correctly renumbered.
 - Performed regression testing to confirm that budget calculations, category summaries, and savings progress automatically update after expenses are deleted.
 - Verified that the application continues to function correctly after all recorded expenses are removed.
+- Successfully tested cancellation functionality for monthly income, expense categories, expense descriptions, expense amounts, and savings goals.
+- Verified that cancelled inputs do not modify existing income, expenses, or savings goals.
+- Performed regression testing to confirm that budget summaries, category summaries, savings progress, and expense deletion continue to work correctly.
+- Verified that invalid inputs are handled correctly and that the application exits successfully.
+- Successfully completed all ten final manual and regression tests.
 
 **Emerging Tasks:**
-- [ ] Implement an input cancellation feature that allows users to return to the main menu when they accidentally select an incorrect option. This need was identified during manual testing of the expense deletion feature.
+- [x] Implement an input cancellation feature that allows users to return to the main menu when they accidentally select an incorrect option. This need was identified during manual testing of the expense deletion feature. (Completed during Sprint 3.)
+
+**Sprint 3 Development Summary:**
+
+During Sprint 3, SpendSmart was expanded from a basic income and expense tracker into a more comprehensive student budgeting application. New features include budget calculations, spending warnings, category-based spending summaries, savings goal tracking, expense deletion, and input cancellation.
+
+All six planned code changes were implemented and manually tested. Regression testing was performed throughout development to ensure that existing functionality remained operational.
+
+The application currently stores financial information during the active session. Permanent data storage remains a planned objective for Sprint 4.
