@@ -111,3 +111,33 @@ During Sprint 2, I developed the basic functionality of SpendSmart, including an
 I developed and tested each feature incrementally using Visual Studio Code and GitHub Desktop. I also identified the need for an expense deletion feature during manual testing and added it to my emerging tasks.
 
 During Sprint 3, I plan to implement budget calculations, category-based spending summaries, and savings goal tracking.
+
+### 11. Sprint 3: Development and Progress Tracking
+
+**Sprint 3 Objectives:**
+
+During Sprint 3, I will expand SpendSmart's functionality by implementing budget calculations, category-based spending summaries, savings goal tracking, and expense management features. I will continue developing and testing each feature incrementally using Visual Studio Code and GitHub Desktop.
+
+**Planned Tasks:**
+
+- [x] Implement total expense and remaining budget calculations.
+- [ ] Add budget warnings and financial status messages.
+- [ ] Implement category-based spending summaries.
+- [ ] Implement savings goal tracking.
+- [ ] Add the ability to delete incorrectly entered expenses.
+- [ ] Refine application functionality and input validation.
+- [ ] Perform manual and regression testing.
+- [ ] Create a PowerPoint splash screen introducing SpendSmart.
+- [ ] Upload the PowerPoint to GitHub and submit it in D2L.
+
+**Completed Tasks:**
+- Implemented a budget summary feature that calculates total recorded expenses and the remaining monthly budget.
+- Updated the main menu to include a View Budget Summary option.
+- Applied financial formatting to display income, expenses, and remaining budget with two decimal places.
+
+**Testing and Validation:**
+- Successfully tested the budget summary with no recorded income or expenses, a single expense, and multiple expenses.
+- Verified that total expenses and remaining budget calculations update correctly when monthly income changes.
+- Performed regression testing to confirm that previously recorded expenses remain accessible and existing functionality continues to work.
+
+**Emerging Tasks:**

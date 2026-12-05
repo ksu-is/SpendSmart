@@ -12,7 +12,8 @@ def display_menu():
     print("1. Enter Monthly Income")
     print("2. Add Expense")
     print("3. View Expenses")
-    print("4. Exit")
+    print("4. View Budget Summary")
+    print("5. Exit")
     print("================================")
 
 
@@ -109,6 +110,15 @@ def view_expenses(expenses):
 
     print("\n=====================================")
 
+def view_budget_summary(monthly_income, expenses):
+    total_expenses = sum(expense["amount"] for expense in expenses)
+    remaining_budget = monthly_income - total_expenses
+
+    print("\n========== BUDGET SUMMARY ==========")
+    print(f"Monthly Income: ${monthly_income:.2f}")
+    print(f"Total Expenses: ${total_expenses:.2f}")
+    print(f"Remaining Budget: ${remaining_budget:.2f}")
+    print("====================================")
 
 def main():
     print("Welcome to SpendSmart!")
@@ -118,7 +128,7 @@ def main():
 
     while True:
         display_menu()
-        choice = input("Select an option (1-4): ").strip()
+        choice = input("Select an option (1-5): ").strip()
 
         if choice == "1":
             monthly_income = enter_income()
@@ -130,12 +140,14 @@ def main():
             view_expenses(expenses)
 
         elif choice == "4":
+            view_budget_summary(monthly_income, expenses)
+
+        elif choice == "5":
             print("Thank you for using SpendSmart!")
             break
 
         else:
             print("Invalid option. Please try again.")
-
 
 if __name__ == "__main__":
     main()
