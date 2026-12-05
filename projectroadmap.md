@@ -121,8 +121,8 @@ During Sprint 3, I will expand SpendSmart's functionality by implementing budget
 **Planned Tasks:**
 
 - [x] Implement total expense and remaining budget calculations.
-- [ ] Add budget warnings and financial status messages.
-- [ ] Implement category-based spending summaries.
+- [x] Add budget warnings and financial status messages.
+- [] Implement category-based spending summaries.
 - [ ] Implement savings goal tracking.
 - [ ] Add the ability to delete incorrectly entered expenses.
 - [ ] Refine application functionality and input validation.
@@ -134,10 +134,16 @@ During Sprint 3, I will expand SpendSmart's functionality by implementing budget
 - Implemented a budget summary feature that calculates total recorded expenses and the remaining monthly budget.
 - Updated the main menu to include a View Budget Summary option.
 - Applied financial formatting to display income, expenses, and remaining budget with two decimal places.
+- Implemented spending percentage calculations to show how much of the user's monthly income has been spent.
+- Added financial status messages to notify users when they are within budget, approaching the budget limit, reaching the budget limit, or exceeding their budget.
+- Added a positive income check to prevent division-by-zero errors.
 
 **Testing and Validation:**
 - Successfully tested the budget summary with no recorded income or expenses, a single expense, and multiple expenses.
 - Verified that total expenses and remaining budget calculations update correctly when monthly income changes.
 - Performed regression testing to confirm that previously recorded expenses remain accessible and existing functionality continues to work.
+- Successfully tested budget status messages at 20%, 80%, 100%, and 105% of monthly income spent.
+- Verified that the application handles zero monthly income without calculation errors.
+- Performed regression testing to confirm that updating monthly income recalculates the spending percentage and remaining budget without removing previously recorded expenses.
 
 **Emerging Tasks:**

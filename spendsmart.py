@@ -118,6 +118,23 @@ def view_budget_summary(monthly_income, expenses):
     print(f"Monthly Income: ${monthly_income:.2f}")
     print(f"Total Expenses: ${total_expenses:.2f}")
     print(f"Remaining Budget: ${remaining_budget:.2f}")
+
+    if monthly_income <= 0:
+        print("Budget Status: Please enter a positive monthly income.")
+    else:
+        spending_percentage = (total_expenses / monthly_income) * 100
+
+        print(f"Percentage of Income Spent: {spending_percentage:.2f}%")
+
+        if spending_percentage > 100:
+            print("Budget Status: Warning! You are over budget.")
+        elif spending_percentage == 100:
+            print("Budget Status: You have reached your budget limit.")
+        elif spending_percentage >= 80:
+            print("Budget Status: Caution! You are approaching your budget limit.")
+        else:
+            print("Budget Status: Great job! You are within your budget.")
+
     print("====================================")
 
 def main():
