@@ -16,7 +16,8 @@ def display_menu():
     print("5. View Category Summary")
     print("6. Set Savings Goal")
     print("7. View Savings Progress")
-    print("8. Exit")
+    print("8. Delete Expense")
+    print("9. Exit")
     print("================================")
 
 
@@ -216,6 +217,49 @@ def view_savings_progress(monthly_income, expenses, savings_goal):
 
     print("======================================")
 
+def delete_expense(expenses):
+    if not expenses:
+        print("No expenses are available to delete.")
+        return
+
+    view_expenses(expenses)
+
+    while True:
+        try:
+            choice = int(input("Enter the expense number to delete (0 to cancel): "))
+
+            if choice == 0:
+                print("Expense deletion cancelled.")
+                return
+
+            if 1 <= choice <= len(expenses):
+                break
+
+            print("Invalid expense number. Please try again.")
+
+        except ValueError:
+            print("Please enter a valid expense number.")
+
+    expense = expenses[choice - 1]
+
+    print(f"\nSelected Expense: {expense['description']}")
+    print(f"Amount: ${expense['amount']:.2f}")
+
+    while True:
+        confirm = input("Are you sure you want to delete this expense? (y/n): ").strip().lower()
+
+        if confirm == "y":
+            expenses.pop(choice - 1)
+            print("Expense deleted successfully.")
+            return
+
+        elif confirm == "n":
+            print("Expense deletion cancelled.")
+            return
+
+        else:
+            print("Please enter y or n.")
+
 def main():
     print("Welcome to SpendSmart!")
     print("Take control of your student finances.")
@@ -225,7 +269,7 @@ def main():
 
     while True:
         display_menu()
-        choice = input("Select an option (1-8): ").strip()
+        choice = input("Select an option (1-9): ").strip()
 
         if choice == "1":
             monthly_income = enter_income()
@@ -249,6 +293,9 @@ def main():
             view_savings_progress(monthly_income, expenses, savings_goal)
 
         elif choice == "8":
+            delete_expense(expenses)
+
+        elif choice == "9":
             print("Thank you for using SpendSmart!")
             break
 

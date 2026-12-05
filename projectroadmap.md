@@ -78,7 +78,7 @@ My next step is to begin writing the SpendSmart Python program using the concept
 - [x] Create expense categories and category selection
 - [x] Implement expense entry and recording
 - [x] Display recorded expenses
-- [x] Improve input validation and error handling
+- [x] Implement the ability to delete incorrectly entered expenses in a future sprint. This need was identified during manual testing when an unintended expense was recorded. (Completed during Sprint 3.)
 - [x] Perform manual testing of implemented features
 - [x] Verify that all Sprint 2 commits are pushed to GitHub
 
@@ -124,7 +124,7 @@ During Sprint 3, I will expand SpendSmart's functionality by implementing budget
 - [x] Add budget warnings and financial status messages.
 - [x] Implement category-based spending summaries.
 - [x] Implement savings goal tracking.
-- [ ] Add the ability to delete incorrectly entered expenses.
+- [x] Add the ability to delete incorrectly entered expenses.
 - [ ] Refine application functionality and input validation.
 - [ ] Perform manual and regression testing.
 - [ ] Create a PowerPoint splash screen introducing SpendSmart.
@@ -144,6 +144,10 @@ During Sprint 3, I will expand SpendSmart's functionality by implementing budget
 - Developed a savings progress function that calculates available savings, potential progress, additional funds, and savings shortfalls.
 - Added input validation to prevent invalid, negative, zero, and non-finite savings goal amounts.
 - Updated the main menu to include Set Savings Goal and View Savings Progress options.
+- Implemented expense deletion functionality to allow users to remove incorrectly recorded expenses.
+- Added expense number validation and a confirmation prompt to prevent accidental deletions.
+- Updated the main menu to include a Delete Expense option.
+- Resolved the emerging task identified during Sprint 2 regarding incorrectly entered expenses.
 
 **Testing and Validation:**
 - Successfully tested the budget summary with no recorded income or expenses, a single expense, and multiple expenses.
@@ -160,4 +164,10 @@ During Sprint 3, I will expand SpendSmart's functionality by implementing budget
 - Verified savings progress calculations when the savings goal was exceeded, exactly met, and not met.
 - Confirmed that available savings cannot become negative when expenses exceed monthly income.
 - Performed regression testing to ensure that updating income and savings goals does not remove recorded expenses or affect existing budget and category summaries.
+- Successfully tested expense deletion with empty expense lists, invalid expense numbers, invalid confirmation responses, and cancelled deletions.
+- Verified that selected expenses are successfully removed and remaining expenses are correctly renumbered.
+- Performed regression testing to confirm that budget calculations, category summaries, and savings progress automatically update after expenses are deleted.
+- Verified that the application continues to function correctly after all recorded expenses are removed.
+
 **Emerging Tasks:**
+- [ ] Implement an input cancellation feature that allows users to return to the main menu when they accidentally select an incorrect option. This need was identified during manual testing of the expense deletion feature.
