@@ -128,7 +128,7 @@ During Sprint 3, I will expand SpendSmart's functionality by implementing budget
 - [x] Refine application functionality and input validation.
 - [x] Perform manual and regression testing.
 - [x] Create a PowerPoint splash screen introducing SpendSmart.
-- [ ] Upload the PowerPoint to GitHub and submit it in D2L.
+- [x] Upload the PowerPoint to GitHub and submit it in D2L.
 
 **Completed Tasks:**
 - Implemented a budget summary feature that calculates total recorded expenses and the remaining monthly budget.
@@ -156,6 +156,9 @@ During Sprint 3, I will expand SpendSmart's functionality by implementing budget
 - Created a professional, single-slide PowerPoint splash screen introducing SpendSmart to technical and nontechnical stakeholders.
 - Included the project title, tagline, developer name, key features, and two actual application screenshots.
 - Verified that all six Sprint 3 code commits appear in the GitHub repository.
+- Successfully uploaded the PowerPoint splash screen to the GitHub repository and submitted it in D2L.
+- Removed the temporary PowerPoint file and updated .gitignore to prevent future temporary Microsoft Office files from being tracked.
+- Completed all Sprint 3 development, testing, documentation, and presentation requirements.
 
 **Testing and Validation:**
 - Successfully tested the budget summary with no recorded income or expenses, a single expense, and multiple expenses.
@@ -192,3 +195,9 @@ During Sprint 3, SpendSmart was expanded from a basic income and expense tracker
 All six planned code changes were implemented and manually tested. Regression testing was performed throughout development to ensure that existing functionality remained operational.
 
 The application currently stores financial information during the active session. Permanent data storage remains a planned objective for Sprint 4.
+
+**Sprint 3 Completion Status:**
+
+All Sprint 3 objectives have been successfully completed. Six significant code changes were implemented, tested, documented, and pushed to GitHub. The PowerPoint splash screen was created and submitted to both GitHub and D2L.
+
+During Sprint 4, development will focus on permanent data storage and further application refinements.
