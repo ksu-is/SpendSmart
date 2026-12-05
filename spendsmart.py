@@ -14,7 +14,9 @@ def display_menu():
     print("3. View Expenses")
     print("4. View Budget Summary")
     print("5. View Category Summary")
-    print("6. Exit")
+    print("6. Set Savings Goal")
+    print("7. View Savings Progress")
+    print("8. Exit")
     print("================================")
 
 
@@ -167,15 +169,63 @@ def view_category_summary(expenses):
     print(f"\nTotal Expenses: ${total_expenses:.2f}")
     print("======================================")
 
+def set_savings_goal():
+    while True:
+        try:
+            goal = float(input("Enter your monthly savings goal: $"))
+
+            if not math.isfinite(goal):
+                print("Please enter a finite dollar amount.")
+            elif goal <= 0:
+                print("Savings goal must be greater than zero.")
+            else:
+                print(f"Monthly savings goal saved: ${goal:.2f}")
+                return goal
+
+        except ValueError:
+            print("Please enter a valid dollar amount.")
+
+def view_savings_progress(monthly_income, expenses, savings_goal):
+    print("\n========== SAVINGS PROGRESS ==========")
+
+    if savings_goal <= 0:
+        print("Please set a savings goal first.")
+        return
+
+    if monthly_income <= 0:
+        print("Please enter a positive monthly income first.")
+        return
+
+    total_expenses = sum(expense["amount"] for expense in expenses)
+    remaining_budget = monthly_income - total_expenses
+    available_savings = max(0, remaining_budget)
+    progress = (available_savings / savings_goal) * 100
+
+    print(f"Monthly Savings Goal: ${savings_goal:.2f}")
+    print(f"Available for Savings: ${available_savings:.2f}")
+    print(f"Potential Savings Progress: {progress:.2f}%")
+
+    if available_savings >= savings_goal:
+        extra = available_savings - savings_goal
+        print("Great job! You have enough to meet your savings goal.")
+        print(f"Additional Funds Available: ${extra:.2f}")
+    else:
+        shortfall = savings_goal - available_savings
+        print("You have not reached your savings goal yet.")
+        print(f"Additional Savings Needed: ${shortfall:.2f}")
+
+    print("======================================")
+
 def main():
     print("Welcome to SpendSmart!")
     print("Take control of your student finances.")
     monthly_income = 0.0
     expenses = []
+    savings_goal = 0.0
 
     while True:
         display_menu()
-        choice = input("Select an option (1-6): ").strip()
+        choice = input("Select an option (1-8): ").strip()
 
         if choice == "1":
             monthly_income = enter_income()
@@ -193,6 +243,12 @@ def main():
             view_category_summary(expenses)
 
         elif choice == "6":
+            savings_goal = set_savings_goal()
+
+        elif choice == "7":
+            view_savings_progress(monthly_income, expenses, savings_goal)
+
+        elif choice == "8":
             print("Thank you for using SpendSmart!")
             break
 

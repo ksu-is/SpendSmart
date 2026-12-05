@@ -123,7 +123,7 @@ During Sprint 3, I will expand SpendSmart's functionality by implementing budget
 - [x] Implement total expense and remaining budget calculations.
 - [x] Add budget warnings and financial status messages.
 - [x] Implement category-based spending summaries.
-- [ ] Implement savings goal tracking.
+- [x] Implement savings goal tracking.
 - [ ] Add the ability to delete incorrectly entered expenses.
 - [ ] Refine application functionality and input validation.
 - [ ] Perform manual and regression testing.
@@ -140,6 +140,10 @@ During Sprint 3, I will expand SpendSmart's functionality by implementing budget
 - Implemented a category-based spending summary using dictionaries and loops to organize and calculate expenses.
 - Added percentage calculations to display the proportion of total spending within each expense category.
 - Updated the main menu to include a View Category Summary option.
+- Implemented a monthly savings goal feature that allows users to set and update their savings goals.
+- Developed a savings progress function that calculates available savings, potential progress, additional funds, and savings shortfalls.
+- Added input validation to prevent invalid, negative, zero, and non-finite savings goal amounts.
+- Updated the main menu to include Set Savings Goal and View Savings Progress options.
 
 **Testing and Validation:**
 - Successfully tested the budget summary with no recorded income or expenses, a single expense, and multiple expenses.
@@ -152,5 +156,8 @@ During Sprint 3, I will expand SpendSmart's functionality by implementing budget
 - Verified that category totals and spending percentages are calculated correctly.
 - Resolved an indentation error and successfully reran the application.
 - Performed regression testing to confirm that expense history, budget calculations, and financial status messages continue to work correctly.
-
+- Successfully tested savings goal functionality with invalid inputs, missing income, and missing savings goals.
+- Verified savings progress calculations when the savings goal was exceeded, exactly met, and not met.
+- Confirmed that available savings cannot become negative when expenses exceed monthly income.
+- Performed regression testing to ensure that updating income and savings goals does not remove recorded expenses or affect existing budget and category summaries.
 **Emerging Tasks:**
